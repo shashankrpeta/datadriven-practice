@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wintry_badger_1676), commi
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Medium | 2026-10-19 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Easy | 2026-10-19 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-10-19 |
-| [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Medium | 2026-10-18 |
+| [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-18 |
 
 <!-- datadriven:index:end -->
 

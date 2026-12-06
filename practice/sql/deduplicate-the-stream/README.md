@@ -2,7 +2,7 @@
 
 *Kafka replayed 15 minutes. Your dashboard doubled.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/deduplicate_the_stream)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/deduplicate_the_stream)
 
 ## How it went
 

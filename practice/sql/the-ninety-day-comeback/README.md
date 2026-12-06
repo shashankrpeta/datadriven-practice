@@ -2,7 +2,7 @@
 
 *Everyone shows up once. Who comes back before the quarter ends?*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ninety_day_comeback)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ninety_day_comeback)
 
 ## How it went
 

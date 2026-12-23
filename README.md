@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wintry_badger_1676), commi
 | [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Easy | 2026-11-07 |
 | [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-11-06 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-05 |
-| [Campaign Conversion Window](./practice/sql/campaign-conversion-window) | SQL | Hard | 2026-10-31 |
+| [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2026-10-31 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-10-31 |
 | [Deduplicate the Stream](./practice/sql/deduplicate-the-stream) | SQL | Easy | 2026-10-31 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-10-31 |

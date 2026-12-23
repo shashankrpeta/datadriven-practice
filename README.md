@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wintry_badger_1676), commi
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-10-31 |
 | [Deduplicate the Stream](./practice/sql/deduplicate-the-stream) | SQL | Easy | 2026-10-31 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-10-31 |
-| [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-10-30 |
+| [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-10-30 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-10-30 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-10-30 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-10-29 |

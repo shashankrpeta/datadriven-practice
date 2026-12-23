@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wintry_badger_1676), commi
 | [Deduplicate the Stream](./practice/sql/deduplicate-the-stream) | SQL | Easy | 2026-10-31 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-10-31 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-10-30 |
-| [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-10-30 |
+| [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-10-30 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-10-30 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-10-29 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-29 |

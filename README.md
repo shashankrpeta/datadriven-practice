@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wintry_badger_1676), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Easy | 2026-11-07 |
+| [The Quiet Quarter](./practice/sql/the-quiet-quarter) | SQL | Easy | 2026-11-07 |
 | [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-11-06 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-11-05 |
 | [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2026-10-31 |
